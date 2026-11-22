@@ -10,6 +10,7 @@ import { IconMail, IconPhone } from '../../components/ui/Icons';
 import { useLanguage } from '../../components/i18n/LanguageProvider';
 import { toLocalePath } from '../../lib/i18n/dictionaries';
 import TurnstileWidget from '../../components/ui/TurnstileWidget';
+import { trackLead } from '../../lib/analytics';
 
 const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
@@ -126,6 +127,7 @@ export default function ContactPageClient({ cmsContact }) {
       const result = await res.json();
 
       if (result.ok) {
+        trackLead('contact');
         setSubmitted(true);
         reset();
         formMountedAt.current = Date.now();
