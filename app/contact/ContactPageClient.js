@@ -127,7 +127,7 @@ export default function ContactPageClient({ cmsContact }) {
       const result = await res.json();
 
       if (result.ok) {
-        trackLead('contact');
+        trackLead({ formType: 'general' });
         setSubmitted(true);
         reset();
         formMountedAt.current = Date.now();
