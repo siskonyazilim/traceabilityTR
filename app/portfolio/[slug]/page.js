@@ -254,7 +254,7 @@ export default async function PortfolioDetailPage({ params, searchParams }) {
         },
         "publisher": {
           "@type": "Organization",
-          "name": "Siskon Otomasyon ve Yazılım A.Ş.",
+          "name": "Siskon Yazılım & Otomasyon",
           "logo": {
             "@type": "ImageObject",
             "url": "https://www.traceability.com.tr/siskon-logo-header.svg"

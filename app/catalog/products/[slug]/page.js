@@ -170,7 +170,7 @@ export default async function CatalogProductDetailPage({ params }) {
     "url": pageUrl,
     "publisher": {
       "@type": "Organization",
-      "name": "Siskon Otomasyon ve Yazılım A.Ş.",
+      "name": "Siskon Yazılım & Otomasyon",
       "url": "https://siskon.com.tr"
     },
     "offers": {

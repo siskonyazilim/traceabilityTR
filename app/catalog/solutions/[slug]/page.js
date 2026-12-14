@@ -158,7 +158,7 @@ export default async function CatalogSolutionDetailPage({ params }) {
         description: item.description || item.summary,
         provider: {
           '@type': 'Organization',
-          name: 'Siskon Otomasyon ve Yazılım A.Ş.',
+          name: 'Siskon Yazılım & Otomasyon',
           url: 'https://siskon.com.tr',
         },
         areaServed: {
