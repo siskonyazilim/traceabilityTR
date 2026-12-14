@@ -244,6 +244,7 @@ export const Footer = ({ cmsGlobal }) => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-gray-light">
           <div>
             <p>{copyrightText}</p>
+            <p>Siskon Endüstriyel Otomasyon Sistemleri San. ve Tic. A.Ş.</p>
           </div>
         </div>
       </div>
