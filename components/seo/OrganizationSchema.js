@@ -25,9 +25,10 @@ export function getOrganizationSchema() {
     '@type': 'Organization',
     '@id': ORGANIZATION_ID,
     'name': 'Traceability | Siskon',
+    'legalName': 'Siskon Endüstriyel Otomasyon Sistemleri Sanayi ve Ticaret Anonim Şirketi',
     'alternateName': [
-      'Siskon Otomasyon ve Yazılım A.Ş.',
-      'Siskon Romania SRL',
+      'Siskon Yazılım & Otomasyon',
+      'Siskon Software & Automation',
       'traceability.com.tr',
     ],
     'url': SITE_URL,
@@ -42,7 +43,7 @@ export function getOrganizationSchema() {
     'image': LOGO_URL,
     'description':
       'Siskon, endüstriyel izlenebilirlik, MES ve akıllı fabrika çözümleri alanında 25+ yıllık deneyime sahip lider teknoloji şirketidir. RFID, RTLS, WMS, Poka Yoke ve uçtan uca MES/ERP entegrasyonu çözümleri sunar.',
-    'foundingDate': '1996',
+    'foundingDate': '1997',
     'numberOfEmployees': {
       '@type': 'QuantitativeValue',
       'minValue': 50,
@@ -97,7 +98,7 @@ export function getOrganizationSchema() {
     'sameAs': [
       'https://www.linkedin.com/company/siskonyazilimveotomasyon',
       'https://www.linkedin.com/company/siskonromania/',
-      'https://x.com/siskonyazilim',
+      'https://x.com/SiskonSoftware',
       'https://x.com/siskonromania',
       'https://www.instagram.com/siskonyazilimveotomasyon/',
       'https://www.instagram.com/siskon_romania',

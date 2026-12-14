@@ -8,7 +8,8 @@ import { useLanguage } from '../i18n/LanguageProvider';
 import { getPerformanceMetricLabels } from '../../lib/i18n/contentLocalization';
 
 const Counter = ({ end, duration = 2, label, suffix = '+' }) => {
-  const [count, setCount] = useState(0);
+  // Son değer HTML'de doğrudan yazılı; animasyon yalnızca görünür olunca 0'dan başlar
+  const [count, setCount] = useState(end);
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
   const hasStartedRef = useRef(false);
